@@ -33,5 +33,5 @@ Crear una PWA móvil instalable para un juego de misiones secretas de cenas y fi
 
 ## Estado de fases
 - Fase 1: completada por el usuario; portada React/Vite y SVG del castor en `src/mascot/Beaver.jsx`.
-- Fase 2: interfaz para crear/unirse/sala y SQL/RLS escritos; compilación bloqueada porque faltan `@supabase/supabase-js` y `qrcode.react`. La red de este entorno no resuelve `registry.npmjs.org` (`ENOTFOUND`), por lo que no se pudo instalar ni confirmar la fase. Falta que el usuario ejecute `npm install` en su ordenador con conexión y confirme que compila; después crear el proyecto Supabase gratuito, activar acceso anónimo y pegar URL/clave pública en `.env.local` para probar la conexión real.
+- Fase 2: interfaz para crear/unirse/sala y SQL/RLS escritos; dependencias instaladas y `npm run build` correcto. Falta crear el proyecto Supabase gratuito, activar acceso anónimo, ejecutar `supabase/schema.sql` y crear `.env.local` con URL y clave publishable para probar la conexión real.
 - Fases 3 a 7: pendientes.
