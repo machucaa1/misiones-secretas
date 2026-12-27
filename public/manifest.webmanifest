@@ -1,0 +1,12 @@
+{
+  "name": "Misiones Secretas — Agencia Castor",
+  "short_name": "Agencia Castor",
+  "description": "Misiones secretas para cenas y fiestas",
+  "lang": "es-ES",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6cc36",
+  "theme_color": "#f6cc36",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
