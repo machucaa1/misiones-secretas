@@ -34,5 +34,5 @@ Crear una PWA móvil instalable para un juego de misiones secretas de cenas y fi
 ## Estado de fases
 - Fase 1: completada por el usuario; portada React/Vite y SVG del castor en `src/mascot/Beaver.jsx`.
 - Fase 2: completada a nivel de configuración y compilación. Crear/unirse/sala con código, enlace, QR, apodos únicos, límite de 3–15, expulsión/inicio de anfitrión, persistencia local y Realtime están implementados. `npm run build` correcto; comprobación real de acceso anónimo y RPC `join_game` correcta. No se creó partida de prueba ni se verificó la experiencia completa en varios navegadores.
-- Fase 3: pendiente de GitHub y Cloudflare; en este entorno no están instalados/autenticados `gh` ni `wrangler`, ni hay remoto Git configurado. Requiere que el usuario conecte o autorice sus cuentas.
+- Fase 3: repositorio privado GitHub configurado y `master` enviado a `https://github.com/machucaa1/misiones-secretas.git`. Falta crear/conectar el proyecto Cloudflare Pages y cargar las dos variables públicas de Supabase en su configuración de compilación. No hay `wrangler` instalado ni cuenta Cloudflare conectada en este entorno.
 - Fases 4 a 7: pendientes.
