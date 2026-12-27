@@ -33,5 +33,6 @@ Crear una PWA móvil instalable para un juego de misiones secretas de cenas y fi
 
 ## Estado de fases
 - Fase 1: completada por el usuario; portada React/Vite y SVG del castor en `src/mascot/Beaver.jsx`.
-- Fase 2: interfaz para crear/unirse/sala y SQL/RLS escritos; dependencias instaladas y `npm run build` correcto. `.env.local` ya está configurado (también se aceptan nombres `NEXT_PUBLIC_*`). La prueba real alcanza Supabase, pero devuelve `Anonymous sign-ins are disabled` (HTTP 422). El usuario debe activar **Authentication > Sign In / Providers > Allow anonymous sign-ins**. Después falta validar que `supabase/schema.sql` se ejecutó y repetir prueba real. Las claves no se registran aquí.
-- Fases 3 a 7: pendientes.
+- Fase 2: completada a nivel de configuración y compilación. Crear/unirse/sala con código, enlace, QR, apodos únicos, límite de 3–15, expulsión/inicio de anfitrión, persistencia local y Realtime están implementados. `npm run build` correcto; comprobación real de acceso anónimo y RPC `join_game` correcta. No se creó partida de prueba ni se verificó la experiencia completa en varios navegadores.
+- Fase 3: pendiente de GitHub y Cloudflare; en este entorno no están instalados/autenticados `gh` ni `wrangler`, ni hay remoto Git configurado. Requiere que el usuario conecte o autorice sus cuentas.
+- Fases 4 a 7: pendientes.
